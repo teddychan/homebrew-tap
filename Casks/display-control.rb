@@ -15,6 +15,7 @@ cask "display-control" do
   uninstall quit: "com.dragonapp.display-control"
 
   zap trash: [
+    "~/Library/Application Support/com.dragonapp.display-control.locks",
     "~/Library/Caches/com.dragonapp.display-control",
     "~/Library/HTTPStorages/com.dragonapp.display-control",
     "~/Library/Logs/com.dragonapp.display-control",
