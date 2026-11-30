@@ -1,6 +1,6 @@
 cask "display-control" do
-  version "1.0.0"
-  sha256 "a29c29ee2c709be6e432976f7e8fd1e3d42b3dda5f06ce9230727ea889601d65"
+  version "1.0.1"
+  sha256 "2e9f0fcd382f74bdca177ab9b0033441f617096fccd136881cb0d5bdb653a78a"
 
   url "https://github.com/teddychan/display-control-macos/releases/download/v#{version}/DisplayControl-v#{version}.zip"
   name "Display Control"
