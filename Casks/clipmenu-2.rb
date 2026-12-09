@@ -1,6 +1,6 @@
 cask "clipmenu-2" do
-  version "2.24.3"
-  sha256 "808fa00f7ded7c4724290bf973a63b5c26a4bb4c2ed09bb802d3799be728c796"
+  version "2.24.5"
+  sha256 "e72bb4225db755a83b86021e6bfcbba3c867a2435486a1feeb8675764dc24223"
 
   url "https://github.com/teddychan/clipmenu-2-macos/releases/download/v#{version}/ClipMenu-2-v#{version}.zip"
   name "ClipMenu 2"
