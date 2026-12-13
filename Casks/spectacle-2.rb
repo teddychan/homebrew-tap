@@ -1,6 +1,6 @@
 cask "spectacle-2" do
-  version "2.9.1"
-  sha256 "d3e6576788409b2067f2080369b97f8b2252170bd20117bafbedf5f2245b8efd"
+  version "2.9.2"
+  sha256 "37a5dee23d05135d267db190f961bd84e8dff3bfd713b5eb19c5dd9196a56d60"
 
   url "https://github.com/teddychan/spectacle-2-macos/releases/download/v#{version}/Spectacle2-v#{version}.zip"
   name "Spectacle 2"
