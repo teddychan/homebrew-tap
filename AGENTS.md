@@ -6,7 +6,7 @@ Homebrew tap (`teddychan/tap`) holding the casks for the Dragon Apps (ClipMenu 2
 
 ### Editing casks
 
-- `Casks/handfree.rb` has no release CI behind it: its `version` and `sha256` are bumped by hand with each HandFree release. Its zip is on `teddychan/www.dragonapp.com` releases (tag `handfree-macos-v<version>`).
+- `Casks/handfree.rb` is bumped by HandFree's release workflow on each `vX.Y.Z` tag push: a PR that changes only `version` and `sha256`, which the workflow merges itself. Its zip is on `teddychan/www.dragonapp.com` releases (tag `handfree-macos-v<version>`). A hand bump of those two lines, validated as below, is the fallback when a release run stops after the Release is public.
 - Release CI only bumps `version` and `sha256`. Every other stanza (`depends_on`, `uninstall`, `zap`) is hand-maintained and persists across releases, so fix it in the cask file directly.
 - Declare a macOS 26 floor as `depends_on macos: :tahoe`. The string forms (`">= 26"`, `"26"`) are rejected when the cask loads.
 - Declare `depends_on arch: :arm64` for any app that ships an arm64-only build; leaving it out lets Homebrew install a build that cannot launch, the same class of bug as a missing macOS floor.
