@@ -1,6 +1,6 @@
 cask "handfree" do
-  version "3.2.1"
-  sha256 "e873d673fa2965de94ea9acb34a189a3d08456d98e20e38f97ce281b76858c8d"
+  version "3.3.0"
+  sha256 "a31647fbbe776ffb76f7c5e820e473d9dc1cbf0dd152821e98ea41f8392b3c5a"
 
   url "https://github.com/teddychan/www.dragonapp.com/releases/download/handfree-macos-v#{version}/HandFree-#{version}.zip"
   name "HandFree"
