@@ -1,6 +1,6 @@
 cask "yahoo-keykey-2" do
-  version "2.21.0"
-  sha256 "66531f03aed3bdd965046c0ae64eba71bbef5e99d8270a5b51206502ba53140e"
+  version "2.22.0"
+  sha256 "246a21040f1a2bcb10260adb62e7e23910acc98be47279042778d470889060d8"
 
   url "https://github.com/teddychan/yahoo-keykey-2-macos/releases/download/v#{version}/YahooKeyKey2-#{version}.zip"
   name "Yahoo! KeyKey 2"
