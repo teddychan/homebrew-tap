@@ -1,6 +1,6 @@
 cask "orca-needs-you" do
   version "1.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "ce57d30c7af8a6558d74e3dd83b5d8ac7228d47eba1eea6325ab0fec29badf03"
 
   url "https://github.com/teddychan/orca-needs-you-macos/releases/download/v#{version}/OrcaNeedsYou-v#{version}.zip"
   name "Orca Needs You"
