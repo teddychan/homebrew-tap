@@ -1,6 +1,6 @@
 cask "ice-2" do
-  version "3.2.0"
-  sha256 "930c13cbb7df908a66b8137e9f124d22918b3c2c810f1697c528fbfe0a835226"
+  version "3.3.0"
+  sha256 "c5a08d6c4b1eacc9bbc6d76073fede832f6d8bec7aa15f7c1a6a79bcd6f2f926"
 
   url "https://github.com/teddychan/ice-2-macos/releases/download/v#{version}/Ice-2-v#{version}.zip"
   name "Ice 2"
