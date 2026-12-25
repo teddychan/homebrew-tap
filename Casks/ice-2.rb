@@ -1,6 +1,13 @@
 cask "ice-2" do
+  # macOS 27.0 to 27.3 stays on 3.3.2, because depends_on can't name 27.3.1. The release workflow
+  # rewrites only the lines that start with exactly two spaces, so keep this indentation.
+  if MacOS.full_version < "27.3.1"
+    version "3.3.2"
+    sha256 "b400d0057bba72bc9cac0ab1a6a868070caccde966ddde7ca610ed5742457db9"
+  else
   version "3.3.2"
   sha256 "b400d0057bba72bc9cac0ab1a6a868070caccde966ddde7ca610ed5742457db9"
+  end
 
   url "https://github.com/teddychan/ice-2-macos/releases/download/v#{version}/Ice-2-v#{version}.zip"
   name "Ice 2"
